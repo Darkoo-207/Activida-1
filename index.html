@@ -1,1 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triqui</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
+<body>
+
+    <div class="contenedor">
+        <h1>🎮 Triqui</h1>
+
+        <p id="mensaje">Turno del jugador X</p>
+
+        <div class="tablero">
+            <button class="casilla" onclick="jugar(0)"></button>
+            <button class="casilla" onclick="jugar(1)"></button>
+            <button class="casilla" onclick="jugar(2)"></button>
+
+            <button class="casilla" onclick="jugar(3)"></button>
+            <button class="casilla" onclick="jugar(4)"></button>
+            <button class="casilla" onclick="jugar(5)"></button>
+
+            <button class="casilla" onclick="jugar(6)"></button>
+            <button class="casilla" onclick="jugar(7)"></button>
+            <button class="casilla" onclick="jugar(8)"></button>
+        </div>
+
+        <button class="reiniciar" onclick="reiniciar()">
+            🔄 Reiniciar juego
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
